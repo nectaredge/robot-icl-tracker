@@ -1,5 +1,9 @@
 # Change log
 
+## 22 December 2026, licence
+
+- The tracker is public, under CC BY 4.0.
+
 ## Version 2, 22 December 2026
 
 - The tracker now leads with one question: which demonstration should the robot be given? The new main page is choosing.md.

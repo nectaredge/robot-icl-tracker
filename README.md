@@ -70,3 +70,7 @@ Open an issue or a pull request with the arXiv link and the sentence or table fr
 ## Who keeps this
 
 This tracker is kept by the team behind [RoboDB](https://robodb.app), a search service for robot demonstration data. We have an interest in the answer: if choosing the demonstration does not matter, neither does a service that finds one. That is why results against it are listed in the same way as results for it, and why every figure has its source.
+
+## Licence
+
+The tables, descriptions and data here are under [CC BY 4.0](LICENSE). You can reuse them, including commercially, if you credit "Robot in-context learning tracker, RoboDB" with a link to this repository and say if you changed anything. Paper titles and the passages quoted from abstracts belong to their authors.
