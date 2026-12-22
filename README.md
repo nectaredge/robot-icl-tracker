@@ -1,28 +1,39 @@
-# Robot in-context learning tracker
+# Robot in-context learning tracker: which demonstration should the robot be given?
 
-A reference list of research on robots that learn a task from a demonstration supplied at run time, without retraining the model, and on how that demonstration is chosen.
+A robot policy can now be shown a demonstration of a new task while it runs, with its weights left as they were, and sometimes it then does the task. When there are many demonstrations to choose from, somebody has to pick one. This tracker collects what has been published about that choice, including the results that say it does not matter.
 
-The question behind it: a robot policy is given one or a few demonstrations of a new task in its context, and its weights stay as they were. Does it then do the task? And when there are many demonstrations to choose from, which one should it be given?
+Version 2, dated 22 December 2026.
 
-This is version 1, dated 21 December 2026. It lists 126 papers posted to arXiv between October 2022 and December 2026.
+## What the papers say so far
+
+- **Choosing beats a random pick, in the few papers that tested it.** We know of 8 that put a chosen demonstration, or a chosen piece of past experience, against a random one while the robot works. In all 8 at least one way of choosing did better.
+- **Looking similar is a weak guide.** In [the paper built to test this](https://arxiv.org/abs/2611.22295), the demonstrations that looked most similar did no better than random ones (55.7% and 55.5%), and the ones with the best measured success did better than both (66.4%). In [another](https://arxiv.org/abs/2610.40356) similarity did beat random, and a learned prediction of usefulness beat similarity, by the most where layouts varied.
+- **A poor choice can be worse than none.** In [one test](https://arxiv.org/abs/2610.19495) a random clip took a policy from 47.0% to 36.0%.
+- **Almost all of it is simulation.** Only one of the 8 made this comparison on a real robot, with 40 runs for each way of choosing.
+
+The tables, with the number of runs and the limits of each paper, are in [choosing.md](choosing.md).
 
 ## What is here
 
 | File | What it holds |
 |---|---|
-| [papers.md](papers.md) | Every paper, grouped by approach, with the date, whether the weights stay fixed, where it was evaluated, and one line on what it does. |
-| [measurements.md](measurements.md) | 96 published figures from papers about run-time use, each quoted word for word from the abstract. |
-| [selection.md](selection.md) | 20 papers that compare ways of choosing the demonstration or the data, and 9 results that are negative or null. |
-| [data/papers.json](data/papers.json) | The same records in a form a program can read. |
+| [choosing.md](choosing.md) | The main page. 15 papers that change how the demonstration is chosen while the robot works, read in the full text, with runs, robot or simulation, and limits. |
+| [against.md](against.md) | 12 results that are negative or null for demonstrations in context or for retrieval. |
+| [measurements.md](measurements.md) | 111 published figures from papers about run-time use, each quoted word for word from the abstract. |
+| [papers.md](papers.md) | All 157 papers, grouped by approach, with the date, whether the weights stay fixed, where it was evaluated, and one line on what it does. |
+| [training-data.md](training-data.md) | 15 papers that choose data to train on. A neighbouring question, kept apart. |
+| [data/](data) | The same records in a form a program can read. |
 | [CHANGELOG.md](CHANGELOG.md) | What changed and when. |
+
+This is not a complete list of robot in-context learning. For that, see [awesome-robots-icl](https://github.com/JethroJames/awesome-robots-icl), which covers the whole field and is much larger.
 
 ## How to read it
 
-- **Everything is taken from arXiv listings and abstracts.** Titles and dates come from the arXiv API. Descriptions are written from the abstract. Figures are quoted, never paraphrased, and each quote was checked by program against the abstract text. The full papers were not read for this version, so a detail that only appears in the body of a paper is not here yet.
-- **An abstract is the authors' own summary.** It usually reports what worked. Treat the measurement table as a list of claims with their sources and not as a ranking.
-- **Figures are not comparable across papers.** Tasks, robots, numbers of trials and baselines all differ.
-- **"Weights fixed?" is the column that matters most.** Many papers use the words retrieval, memory or in-context for methods that still train on the retrieved data. Those are listed as neighbouring work and marked.
-- **Results that go against the idea are listed the same way as results for it.** See the second table in [selection.md](selection.md).
+- **[choosing.md](choosing.md) comes from full papers, everything else from abstracts.** For the papers on that page we read the set-up and the comparison, not every page. For the rest, titles and dates come from the arXiv API, descriptions are written from the abstract, and figures are quoted from it.
+- **Every figure was checked by program** against the text it came from. That catches a mistyped number. It does not catch a misunderstanding, so corrections are welcome.
+- **An abstract is the authors' own summary.** It usually reports what worked. Treat [measurements.md](measurements.md) as a list of claims with their sources and not as a ranking.
+- **Figures are not comparable across papers.** Tasks, robots, numbers of runs and baselines all differ.
+- **"Weights fixed?" separates two kinds of paper.** Many use the words retrieval, memory or in-context for methods that still train on the retrieved data. Those are listed as neighbouring work and marked.
 
 ## Terms
 
@@ -48,14 +59,14 @@ Companies use their own names for these ideas in product announcements. Those wi
 
 ## What is not here yet
 
-- Figures that appear only in the body of a paper, including numbers of trials.
+- Full-text reading of the papers that are not in [choosing.md](choosing.md).
 - Papers outside arXiv, and company announcements.
 - Work on in-context reinforcement learning outside robotics.
 
 ## Adding or correcting an entry
 
-Open an issue or a pull request with the arXiv link and the sentence from the paper that supports the change. Corrections from authors are welcome and are recorded in the change log.
+Open an issue or a pull request with the arXiv link and the sentence or table from the paper that supports the change. Corrections from authors are welcome and are recorded in the change log.
 
 ## Who keeps this
 
-This tracker is kept by the team behind [RoboDB](https://robodb.app), a search service for robot demonstration data. We have an interest in the question of how demonstrations are chosen, which is why results against retrieval are listed here in the same way as results for it, and why every figure is a quote with its source.
+This tracker is kept by the team behind [RoboDB](https://robodb.app), a search service for robot demonstration data. We have an interest in the answer: if choosing the demonstration does not matter, neither does a service that finds one. That is why results against it are listed in the same way as results for it, and why every figure has its source.

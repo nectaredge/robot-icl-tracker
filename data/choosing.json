@@ -1,0 +1,258 @@
+{
+ "against_random": [
+  {
+   "pool": "20 demonstrations of the right task",
+   "rules": "Five with the highest measured success 66.4%. Five that look most similar 55.7%.",
+   "random": "55.5%",
+   "none": "Not tested. The five with the lowest measured success: 43.8%.",
+   "runs": "760 per rule, 19 tasks",
+   "where": "Simulation (LIBERO)",
+   "source": "Table 1, sections 4.2 to 4.4",
+   "limits": "One checkpoint of a third-party version of RICL. Measuring which demonstrations help cost 600 simulated runs per task. On 7 of the tasks the gain over similarity was there with pools of 3 and 5 and gone at 10.",
+   "arxiv_id": "2611.22295",
+   "version_read": "2611.22295v1",
+   "title": "Similar Is Not Useful: Selecting In-Context Demonstrations by Closed-Loop Utility"
+  },
+  {
+   "pool": "50 demonstrations of the right task, in three kinds of store: ordinary, with more varied layouts, and with 16 unrelated demonstrations mixed in",
+   "rules": "A learned prediction of which demonstrations will help 85.5%, 74.0% and 82.7%. Most similar images, the better of two encoders, 84.8%, 66.0% and 79.1%.",
+   "random": "80.2%, 55.1% and 66.9%",
+   "none": "Not tested in this comparison",
+   "runs": "3,600 per rule and store, 12 tasks, 3 training seeds",
+   "where": "Simulation (LIBERO)",
+   "source": "Table 2, section 4.3, appendix F",
+   "limits": "Eight demonstrations at a time. The policy was trained to use context. The learned rule gains little on ordinary stores and most on varied ones.",
+   "arxiv_id": "2610.40356",
+   "version_read": "2610.40356v1",
+   "title": "JEDI: Joint-Embedding Demonstration Compression for In-Context Imitation Learning"
+  },
+  {
+   "pool": "20 demonstrations of each task, all tasks together. A random pick came from the right task 4.1% of the time.",
+   "rules": "Features from the policy itself 40.4%. Image similarity 40.0%. Image and robot state 36.8%.",
+   "random": "26.0%",
+   "none": "Not tested",
+   "runs": "250 per rule, 25 tasks",
+   "where": "Simulation (LIBERO)",
+   "source": "Tables 1 and 2",
+   "limits": "Allowing for differences between tasks, only the policy's own features are reliably above random. The three rules cannot be told apart. Tasks were kept only if the image rule had worked on them at least once, which may favour that rule.",
+   "arxiv_id": "2610.05492",
+   "version_read": "2610.05492v1",
+   "title": "When Does Retrieval Help? A Study of In-Context Adaptation in Vision-Language-Action Models"
+  },
+  {
+   "pool": "Demonstrations of the task it was given, plus the system's own successful attempts from other starting positions",
+   "rules": "Image similarity 65%",
+   "random": "50%",
+   "none": "Not tested. One fixed demonstration: 45%.",
+   "runs": "120 per rule, 6 tasks",
+   "where": "Simulation (ALOHA)",
+   "source": "Table II",
+   "limits": "The system searches over up to 15 attempts in a simulator before it acts, and the store grows as it searches, so the demonstration is one part of a larger loop.",
+   "arxiv_id": "2603.08269",
+   "version_read": "2603.08269v2",
+   "title": "SAIL: Test-Time Scaling for In-Context Imitation Learning with VLM"
+  },
+  {
+   "setting": "frozen DreamZero policy",
+   "pool": "Robot video clips",
+   "rules": "Best match, re-ranked by a general model 56.3%. Best match 50.3%. Best match with another embedding model 43.3%.",
+   "random": "36.0%",
+   "none": "47.0%",
+   "runs": "300 per rule, 3 tasks",
+   "where": "Simulation (DROID-Sim)",
+   "source": "Table 2",
+   "limits": "One fixed clip per task for all runs. A random clip, and the weaker embedding model on its own, did worse than no clip.",
+   "arxiv_id": "2610.19495",
+   "version_read": "2610.19495v1",
+   "title": "Robota-Embed: Unified VLA Embeddings for Robot In-Context Learning and Evolution"
+  },
+  {
+   "setting": "Fast-WAM policy trained to use context",
+   "pool": "Clips of people from EgoDex",
+   "rules": "Best match 92.8%",
+   "random": "88.0%",
+   "none": "86.4%",
+   "runs": "250 per rule, 5 tasks",
+   "where": "Simulation (LIBERO, a difficult subset)",
+   "source": "Table 4, appendix C.5, Table 25",
+   "limits": "The policy was trained with retrieved clips. The same trained policy is used for the best match and the random clip, but not for the run without a clip.",
+   "arxiv_id": "2610.19495",
+   "version_read": "2610.19495v1",
+   "title": "Robota-Embed: Unified VLA Embeddings for Robot In-Context Learning and Evolution"
+  },
+  {
+   "pool": "Successful runs with the same action verb",
+   "rules": "Geometry of gripper and object 39.1% and 69.6%. Appearance only 25.5% and 46.2%.",
+   "random": "15.8% and 29.9%",
+   "none": "13.1% and 24.0%. With the policy replanning more often, as the method does in part: 18.6% and 32.1%.",
+   "runs": "FailureBench (856 starting states) and ManiSkill3 out of distribution. The evaluation was repeated three times.",
+   "where": "Simulation",
+   "source": "Table 3, appendix D.2",
+   "limits": "The retrieved run guides the action, it is not shown to the model as an example. One fixed run for every verb did worse than no memory (3.8% and 9.5%). Against the policy that replans more often, a random run did worse than none.",
+   "arxiv_id": "2611.41672",
+   "version_read": "2611.41672v1",
+   "title": "RAAG: Training-Free Retrieval-Augmented Action Generation Guided by Gripper--Object Geometry from Successful Experience"
+  },
+  {
+   "pool": "Short records of what an action did, taken from other tasks",
+   "rules": "Nearest record 95% and 80%",
+   "random": "55% and 45%",
+   "none": "85% and 70% with no stored records, from a separate test (Table III). Records from the task itself: 100% and 80%.",
+   "runs": "20 per rule on each of 2 tasks",
+   "where": "Real robot",
+   "source": "Section IV-F1, figure 7",
+   "limits": "Compares short interaction records, not whole demonstrations. 40 runs per rule in all.",
+   "arxiv_id": "2608.30880",
+   "version_read": "2608.30880v2",
+   "title": "Zeva: In-Context Causal Learning for Generalizable Embodied Manipulation"
+  },
+  {
+   "pool": "Segments of one demonstration of the task",
+   "rules": "In new scenes and on new tasks: a trained selector 63.1% and 36.4%. Retrieval 42.9% and 17.0%.",
+   "random": "27.4% and 7.0%",
+   "none": "The whole demonstration, with no selection: 48.6% and 16.7%.",
+   "runs": "In the main results, 500 per task in new scenes and 100 on new tasks",
+   "where": "Simulation (RoboTwin 2.0)",
+   "source": "Table 4",
+   "limits": "Chooses which part of a demonstration to follow, not which demonstration. Retrieval did worse than showing the whole demonstration in new scenes.",
+   "arxiv_id": "2612.09104",
+   "version_read": "2612.09104v1",
+   "title": "JEV-WAM: In-Context Learning from Human Ego Demonstrations"
+  }
+ ],
+ "rules_compared": [
+  {
+   "what": "By progress through the task, against by visual similarity",
+   "result": "On 8 unseen tasks: 23.8% against 15.0% success, and 55.5% against 42.1% of the task completed.",
+   "runs": "10 per task",
+   "where": "Real robot",
+   "source": "Section IV, figure 4",
+   "limits": "Not a change of rule alone: each rule was tested with a policy trained on it, and when the rules were swapped each policy did best with its own. The paper gives 23.8% in its results and 25.0% in its introduction and limitations.",
+   "arxiv_id": "2611.08698",
+   "version_read": "2611.08698v2",
+   "title": "VICTR: Value-Informed In-Context Learning for Vision-Language-Action Models"
+  },
+  {
+   "what": "A retriever trained on which actions match, against an off-the-shelf image encoder",
+   "result": "Average success rose from 4.5% to 12.4% for RAEA, and from 8.9% to 13.0% and from 4.7% to 20.9% for two variants of RICL.",
+   "runs": "50 per task, 40 tasks",
+   "where": "Simulation (LIBERO)",
+   "source": "Table 1",
+   "limits": "Tasks held out from training, three demonstrations each. No random choice was tested on success.",
+   "arxiv_id": "2608.25585",
+   "version_read": "2608.25585v2",
+   "title": "RA-VLA: Retrieval-Augmented VLA for Test-Time Adaptation"
+  },
+  {
+   "what": "What the search compares, when the retrieved actions are replayed with no policy",
+   "result": "Image, state and language together 91.7%. The same without the instruction 64.6%. Raw pixels 57.2%. Only the single nearest demonstration 78.6%.",
+   "runs": "2,000 per variant, 40 tasks",
+   "where": "Simulation (LIBERO)",
+   "source": "Table 3",
+   "limits": "1,693 demonstrations of the same tasks were in the store. With 10% of them success was 77.4%.",
+   "arxiv_id": "2611.13160",
+   "version_read": "2611.13160v1",
+   "title": "How Much of Your VLA Is kNN"
+  },
+  {
+   "what": "Small images with the average image removed and recent history included, against the plain current image, against DINOv3 features of the current image",
+   "result": "68.2%, 54.4% and 39.0% with three demonstrations per task.",
+   "runs": "50 per task, 40 tasks",
+   "where": "Simulation (LIBERO)",
+   "source": "Table 3",
+   "limits": "Replays the retrieved actions. On RoboTwin 2.0, where layouts vary more, the same method reached 15.0% with five demonstrations.",
+   "arxiv_id": "2612.33305",
+   "version_read": "2612.33305v1",
+   "title": "An Empirical Study of Nonparametric Replay for Few-Shot Robot Manipulation"
+  },
+  {
+   "what": "DINOv2 and SigLIP features together, against CLIP features",
+   "result": "Roughly twice the success, with no table of figures.",
+   "runs": "Not stated for this comparison",
+   "where": "Real robot",
+   "source": "Section IV-C",
+   "limits": "The task is reaching for an object. With no demonstrations from the same scene, success was 0% for every method.",
+   "arxiv_id": "2505.09040",
+   "version_read": "2505.09040v3",
+   "title": "RT-Cache: Training-Free Retrieval for Real-Time Manipulation"
+  },
+  {
+   "what": "A learned search over a graph of motions, against taking the best matches directly",
+   "result": "89.0% against 63.8%. The policy with no retrieval reached 77.1%.",
+   "runs": "Unclear",
+   "where": "Simulation (LIBERO-Plus)",
+   "source": "Table 5",
+   "limits": "Taking the best matches directly did worse than no retrieval. The appendix says this test used one suite, but the figures match the averages for the whole benchmark.",
+   "arxiv_id": "2610.37215",
+   "version_read": "2610.37215v1",
+   "title": "Retrieve to Act: Motion Primitive Graph Retrieval for Robust VLA Execution"
+  },
+  {
+   "what": "One nearest successful action, against a weighted blend, against a blend filtered for consistency",
+   "result": "93.6%, 94.0% and 94.4%. The policy with no retrieval reached 92.4%.",
+   "runs": "50 per task, 10 tasks in the main results",
+   "where": "Simulation (LIBERO-10)",
+   "source": "Table 4",
+   "limits": "The differences are small and start from a high base.",
+   "arxiv_id": "2605.10094",
+   "version_read": "2605.10094v2",
+   "title": "Retrieve-then-Steer: Online Success Memory for Test-Time Adaptation of Generative VLAs"
+  }
+ ],
+ "wrong_demonstration": [
+  {
+   "result": "With the task's own demonstrations 26.2%, with another task's 0.6%, on 8 tasks the policy was not trained on. On 12 it was trained on: 87.9% and 1.7%.",
+   "runs": "20 per task",
+   "where": "Simulation",
+   "source": "Section 4.1",
+   "arxiv_id": "2611.22295",
+   "version_read": "2611.22295v1",
+   "title": "Similar Is Not Useful: Selecting In-Context Demonstrations by Closed-Loop Utility"
+  },
+  {
+   "result": "Right demonstration 98.8%, none 62.4%, wrong task 44.9%.",
+   "runs": "Not stated for this table. 500 per suite in the main results.",
+   "where": "Simulation",
+   "source": "Table 5",
+   "arxiv_id": "2608.11671",
+   "version_read": "2608.11671v1",
+   "title": "StellaVLA: In-Context Structured Demonstration for Generalizable Vision-Language-Action Models"
+  },
+  {
+   "result": "Right demonstration 63.2%, unrelated 0.0%, shuffled 2.0%, reversed 25.2%.",
+   "runs": "250 per method under each of three seeds",
+   "where": "Simulation",
+   "source": "Table 5",
+   "arxiv_id": "2612.11911",
+   "version_read": "2612.11911v1",
+   "title": "Watching the Demo, or Ignoring It? Demonstration-Faithful In-Context Imitation for World Action Models"
+  },
+  {
+   "result": "Right demonstration 67.3%, wrong demonstration 23.7%.",
+   "runs": "50 per task, 6 tasks",
+   "where": "Real robot",
+   "source": "Table S6",
+   "arxiv_id": "2611.32353",
+   "version_read": "2611.32353v1",
+   "title": "Any2Act: Scaling In-Context Robot Learning from Heterogeneous Demonstrations"
+  },
+  {
+   "result": "No clip 47.0%, random clip 36.0%.",
+   "runs": "300 per condition",
+   "where": "Simulation",
+   "source": "Table 2",
+   "arxiv_id": "2610.19495",
+   "version_read": "2610.19495v1",
+   "title": "Robota-Embed: Unified VLA Embeddings for Robot In-Context Learning and Evolution"
+  },
+  {
+   "result": "With a randomly chosen demonstration the policy reached 80%, the same as the original policy without the method.",
+   "runs": "10 per task, 3 tasks",
+   "where": "Real robot",
+   "source": "Section 6",
+   "arxiv_id": "2508.02062",
+   "version_read": "2508.02062v1",
+   "title": "RICL: Adding In-Context Adaptability to Pre-Trained Vision-Language-Action Models"
+  }
+ ]
+}

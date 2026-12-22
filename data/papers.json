@@ -1,5 +1,139 @@
 [
  {
+  "arxiv_id": "1703.07326",
+  "version_read": "1703.07326v3",
+  "title": "One-Shot Imitation Learning",
+  "posted": "2017-03-21",
+  "category": "policy trained to use context",
+  "weights_fixed": "yes",
+  "evaluated_on": "simulation",
+  "summary_line": "Trains a network on pairs of demonstrations so that one demonstration of a new block-stacking task tells it what to do.",
+  "compares_ways_of_choosing": false,
+  "negative_or_null_result": false,
+  "quotes_from_abstract": []
+ },
+ {
+  "arxiv_id": "1804.08606",
+  "version_read": "1804.08606v1",
+  "title": "Zero-Shot Visual Imitation",
+  "posted": "2018-04-23",
+  "category": "policy trained to use context",
+  "weights_fixed": "yes",
+  "evaluated_on": "simulation and real robot",
+  "summary_line": "A robot explores on its own first, then follows a sequence of images showing the task, with no expert actions.",
+  "compares_ways_of_choosing": false,
+  "negative_or_null_result": false,
+  "quotes_from_abstract": []
+ },
+ {
+  "arxiv_id": "1810.03237",
+  "version_read": "1810.03237v1",
+  "title": "Task-Embedded Control Networks for Few-Shot Imitation Learning",
+  "posted": "2018-10-08",
+  "category": "policy trained to use context",
+  "weights_fixed": "yes",
+  "evaluated_on": "simulation and real robot",
+  "summary_line": "Learns a task embedding from one or more demonstrations and conditions the control network on it.",
+  "compares_ways_of_choosing": false,
+  "negative_or_null_result": false,
+  "quotes_from_abstract": []
+ },
+ {
+  "arxiv_id": "1812.00940",
+  "version_read": "1812.00940v1",
+  "title": "Visual Memory for Robust Path Following",
+  "posted": "2018-12-03",
+  "category": "policy trained to use context",
+  "weights_fixed": "yes",
+  "evaluated_on": "simulation",
+  "summary_line": "A first network summarises one demonstrated path and a second retraces it under noise and changes.",
+  "compares_ways_of_choosing": false,
+  "negative_or_null_result": false,
+  "quotes_from_abstract": []
+ },
+ {
+  "arxiv_id": "1911.01103",
+  "version_read": "1911.01103v1",
+  "title": "Learning One-Shot Imitation from Humans without Humans",
+  "posted": "2019-11-04",
+  "category": "human video as the demonstration",
+  "weights_fixed": "yes",
+  "evaluated_on": "simulation and real robot",
+  "summary_line": "Embeds one human demonstration to condition a control policy, trained on simulated arms in place of real human video.",
+  "compares_ways_of_choosing": false,
+  "negative_or_null_result": false,
+  "quotes_from_abstract": []
+ },
+ {
+  "arxiv_id": "2011.05970",
+  "version_read": "2011.05970v1",
+  "title": "Transformers for One-Shot Visual Imitation",
+  "posted": "2020-11-11",
+  "category": "policy trained to use context",
+  "weights_fixed": "yes",
+  "evaluated_on": "not stated",
+  "summary_line": "A transformer conditioned on a video from another agent, trained to act on unseen task instances.",
+  "compares_ways_of_choosing": false,
+  "negative_or_null_result": false,
+  "quotes_from_abstract": []
+ },
+ {
+  "arxiv_id": "2110.13423",
+  "version_read": "2110.13423v2",
+  "title": "Towards More Generalizable One-shot Visual Imitation Learning",
+  "posted": "2021-10-26",
+  "category": "policy trained to use context",
+  "weights_fixed": "yes",
+  "evaluated_on": "simulation",
+  "summary_line": "Tests one-shot imitation across several task families and proposes a model with self-attention and a contrastive module.",
+  "compares_ways_of_choosing": false,
+  "negative_or_null_result": false,
+  "quotes_from_abstract": []
+ },
+ {
+  "arxiv_id": "2112.01511",
+  "version_read": "2112.01511v2",
+  "title": "The Surprising Effectiveness of Representation Learning for Visual Imitation",
+  "posted": "2021-12-02",
+  "category": "retrieval into context at run time",
+  "weights_fixed": "yes",
+  "evaluated_on": "simulation and real robot",
+  "summary_line": "Learns a visual encoder, then predicts actions by locally weighted regression over the nearest demonstration frames.",
+  "compares_ways_of_choosing": false,
+  "negative_or_null_result": false,
+  "quotes_from_abstract": []
+ },
+ {
+  "arxiv_id": "2202.02005",
+  "version_read": "2202.02005v1",
+  "title": "BC-Z: Zero-Shot Task Generalization with Robotic Imitation Learning",
+  "posted": "2022-02-04",
+  "category": "policy trained to use context",
+  "weights_fixed": "yes",
+  "evaluated_on": "real robot",
+  "summary_line": "A policy conditioned on language or on a video of a person doing the task, tested on tasks it was not trained on.",
+  "compares_ways_of_choosing": false,
+  "negative_or_null_result": false,
+  "quotes_from_abstract": [
+   "we find that this system can perform 24 unseen manipulation tasks with an average success rate of 44%, without any robot demonstrations for those tasks."
+  ]
+ },
+ {
+  "arxiv_id": "2210.03094",
+  "version_read": "2210.03094v2",
+  "title": "VIMA: General Robot Manipulation with Multimodal Prompts",
+  "posted": "2022-10-06",
+  "category": "policy trained to use context",
+  "weights_fixed": "yes",
+  "evaluated_on": "simulation",
+  "summary_line": "A transformer robot agent that takes prompts mixing text and images, including one-shot demonstrations.",
+  "compares_ways_of_choosing": false,
+  "negative_or_null_result": false,
+  "quotes_from_abstract": [
+   "It outperforms alternative designs in the hardest zero-shot generalization setting by up to $2.9\\times$ task success rate given the same training data."
+  ]
+ },
+ {
   "arxiv_id": "2210.11435",
   "version_read": "2210.11435v2",
   "title": "Learning and Retrieval from Prior Data for Skill-based Imitation Learning",
@@ -265,6 +399,21 @@
   ]
  },
  {
+  "arxiv_id": "2412.01441",
+  "version_read": "2412.01441v3",
+  "title": "LMAct: A Benchmark for In-Context Imitation Learning with Long Multimodal Demonstrations",
+  "posted": "2024-12-02",
+  "category": "benchmark or evaluation",
+  "weights_fixed": "yes",
+  "evaluated_on": "simulation",
+  "summary_line": "Tests whether general models learn from up to 512 demonstrations in context, on games, grid worlds and one simulated control task.",
+  "compares_ways_of_choosing": false,
+  "negative_or_null_result": true,
+  "quotes_from_abstract": [
+   "Across our tasks, models rarely manage to fully reach expert performance, and often, presenting more demonstrations has little effect."
+  ]
+ },
+ {
   "arxiv_id": "2412.04759",
   "version_read": "2412.04759v2",
   "title": "REGENT: A Retrieval-Augmented Generalist Agent That Can Act In-Context in New Environments",
@@ -305,6 +454,21 @@
   "negative_or_null_result": false,
   "quotes_from_abstract": [
    "training policies based on data filtered by our method leads to a 5-10% improvement in RoboMimic and better performance on real ALOHA and Franka setups"
+  ]
+ },
+ {
+  "arxiv_id": "2503.01206",
+  "version_read": "2503.01206v3",
+  "title": "Action Tokenizer Matters in In-Context Imitation Learning",
+  "posted": "2025-03-03",
+  "category": "policy trained to use context",
+  "weights_fixed": "yes",
+  "evaluated_on": "simulation and real robot",
+  "summary_line": "Compares ways of encoding actions for in-context imitation and proposes one that keeps motion smooth.",
+  "compares_ways_of_choosing": false,
+  "negative_or_null_result": false,
+  "quotes_from_abstract": [
+   "When integrating into ICIL, LipVQ-VAE improves performance by more than 5.3% in high-fidelity simulators"
   ]
  },
  {
@@ -441,6 +605,19 @@
   "quotes_from_abstract": []
  },
  {
+  "arxiv_id": "2506.12678",
+  "version_read": "2506.12678v1",
+  "title": "Adapting by Analogy: OOD Generalization of Visuomotor Policies via Functional Correspondence",
+  "posted": "2025-06-15",
+  "category": "retrieval into context at run time",
+  "weights_fixed": "yes",
+  "evaluated_on": "real robot",
+  "summary_line": "When a scene looks unfamiliar, a person says which training observations it corresponds to, and the policy acts on those.",
+  "compares_ways_of_choosing": false,
+  "negative_or_null_result": false,
+  "quotes_from_abstract": []
+ },
+ {
   "arxiv_id": "2506.13536",
   "version_read": "2506.13536v1",
   "title": "What Matters in Learning from Large-Scale Datasets for Robot Manipulation",
@@ -468,6 +645,21 @@
   "negative_or_null_result": false,
   "quotes_from_abstract": [
    "training with less than 33% of curated data can yield state-of-the-art diffusion policies on the simulated RoboMimic benchmark, with similar gains observed in hardware"
+  ]
+ },
+ {
+  "arxiv_id": "2506.20668",
+  "version_read": "2506.20668v3",
+  "title": "DemoDiffusion: One-Shot Human Imitation using pre-trained Diffusion Policy",
+  "posted": "2025-06-25",
+  "category": "human video as the demonstration",
+  "weights_fixed": "yes",
+  "evaluated_on": "real robot",
+  "summary_line": "Turns the hand motion of one human demonstration into a rough robot path and lets a pre-trained policy correct it.",
+  "compares_ways_of_choosing": false,
+  "negative_or_null_result": false,
+  "quotes_from_abstract": [
+   "DemoDiffusion achieves 83.8\\% average success rate, compared to 13.8\\% for the pre-trained policy and 52.5\\% for kinematic retargeting"
   ]
  },
  {
@@ -679,6 +871,19 @@
   ]
  },
  {
+  "arxiv_id": "2512.07582",
+  "version_read": "2512.07582v1",
+  "title": "See Once, Then Act: Vision-Language-Action Model with Task Learning from One-Shot Video Demonstrations",
+  "posted": "2025-12-08",
+  "category": "policy trained to use context",
+  "weights_fixed": "yes",
+  "evaluated_on": "simulation and real robot",
+  "summary_line": "A vision-language-action model that takes one expert demonstration video at test time.",
+  "compares_ways_of_choosing": false,
+  "negative_or_null_result": false,
+  "quotes_from_abstract": []
+ },
+ {
   "arxiv_id": "2602.08602",
   "version_read": "2602.08602v3",
   "title": "Mimic Intent, Not Just Trajectories",
@@ -797,6 +1002,19 @@
   ]
  },
  {
+  "arxiv_id": "2604.15215",
+  "version_read": "2604.15215v4",
+  "title": "A Hierarchical Spatiotemporal Action Tokenizer for In-Context Imitation Learning in Robotics",
+  "posted": "2026-04-16",
+  "category": "policy trained to use context",
+  "weights_fixed": "yes",
+  "evaluated_on": "simulation and real robot",
+  "summary_line": "A two-level action encoding over space and time for in-context imitation.",
+  "compares_ways_of_choosing": false,
+  "negative_or_null_result": false,
+  "quotes_from_abstract": []
+ },
+ {
   "arxiv_id": "2604.20348",
   "version_read": "2604.20348v3",
   "title": "Bimanual Robot Manipulation via Multi-Agent In-Context Learning",
@@ -840,6 +1058,21 @@
   "negative_or_null_result": false,
   "quotes_from_abstract": [
    "achieving up to a 207% relative improvement in simulation and increasing real-world success rate from 5.8% to 65.0%"
+  ]
+ },
+ {
+  "arxiv_id": "2606.02745",
+  "version_read": "2606.02745v2",
+  "title": "SeeTraceAct: Visibility-Aware Latent Planning from Cross-Embodiment Demonstration Videos",
+  "posted": "2026-06-01",
+  "category": "human video as the demonstration",
+  "weights_fixed": "yes",
+  "evaluated_on": "simulation and real robot",
+  "summary_line": "A policy conditioned on one demonstration video that also predicts where the end effector will go, tested on video from another body.",
+  "compares_ways_of_choosing": false,
+  "negative_or_null_result": false,
+  "quotes_from_abstract": [
+   "improving real-world average success by 9.5 percentage points"
   ]
  },
  {
@@ -930,6 +1163,19 @@
    "achieving about a 313.4x speedup in influence computation",
    "ATHENA matches or exceeds full-data joint fine-tuning using only 50% of demonstrations in simulation and 66.7% of data across six real-robot tasks"
   ]
+ },
+ {
+  "arxiv_id": "2606.25136",
+  "version_read": "2606.25136v1",
+  "title": "Memory Retrieval in Visuomotor Policies for Long-Horizon Robot Control",
+  "posted": "2026-06-23",
+  "category": "memory of the robot's own experience",
+  "weights_fixed": "yes",
+  "evaluated_on": "not stated",
+  "summary_line": "A policy that looks back over its own long history with attention, trained with question answering so that it looks at the relevant part.",
+  "compares_ways_of_choosing": false,
+  "negative_or_null_result": false,
+  "quotes_from_abstract": []
  },
  {
   "arxiv_id": "2606.30457",
@@ -1044,6 +1290,21 @@
   ]
  },
  {
+  "arxiv_id": "2608.04527",
+  "version_read": "2608.04527v3",
+  "title": "Retrieve in Time, Correct in Frequency",
+  "posted": "2026-08-05",
+  "category": "retrieval into context at run time",
+  "weights_fixed": "yes",
+  "evaluated_on": "simulation",
+  "summary_line": "Finds the matching moment in a past successful episode and transfers only the slow part of its motion to a frozen policy.",
+  "compares_ways_of_choosing": false,
+  "negative_or_null_result": false,
+  "quotes_from_abstract": [
+   "Across four LIBERO suites and 2,000 episodes per condition, RTCF raises aggregate success from 86.4% to 88.4% and improves LIBERO-Long from 61.6% to 68.6%."
+  ]
+ },
+ {
   "arxiv_id": "2608.11671",
   "version_read": "2608.11671v1",
   "title": "StellaVLA: In-Context Structured Demonstration for Generalizable Vision-Language-Action Models",
@@ -1076,6 +1337,36 @@
   ]
  },
  {
+  "arxiv_id": "2609.27780",
+  "version_read": "2609.27780v2",
+  "title": "Task-Prototype Guided Flow Matching for Few-Shot Generalization in Vision-Language Robot Manipulation",
+  "posted": "2026-08-18",
+  "category": "policy trained to use context",
+  "weights_fixed": "yes",
+  "evaluated_on": "real robot",
+  "summary_line": "Turns a few demonstrations into tokens for each phase of the task and guides a flow-matching policy with them, on the SO-101 arm.",
+  "compares_ways_of_choosing": false,
+  "negative_or_null_result": false,
+  "quotes_from_abstract": [
+   "TP-Flow achieves 66.8\\%, 79.6\\%, and 82.1\\% success rates under 1-, 4-, and 6-shot settings"
+  ]
+ },
+ {
+  "arxiv_id": "2608.22301",
+  "version_read": "2608.22301v1",
+  "title": "The Imitator Game: Benchmarking Robot Imitative Ability Beyond Action Prediction",
+  "posted": "2026-08-23",
+  "category": "benchmark or evaluation",
+  "weights_fixed": "unclear",
+  "evaluated_on": "simulation and real robot",
+  "summary_line": "A benchmark of imitating a human demonstration at four levels of difference between the demonstration and the robot's scene.",
+  "compares_ways_of_choosing": false,
+  "negative_or_null_result": true,
+  "quotes_from_abstract": [
+   "yet every model falls below 13% zero-shot success on unseen tasks"
+  ]
+ },
+ {
   "arxiv_id": "2608.24042",
   "version_read": "2608.24042v1",
   "title": "Hierarchical Skill Retrieval for Data-Efficient Adaptation of Vision-Language-Action Models",
@@ -1088,6 +1379,21 @@
   "negative_or_null_result": false,
   "quotes_from_abstract": [
    "HSR improves the average success rate by 10.3% and 21.3% over the strongest baseline, respectively"
+  ]
+ },
+ {
+  "arxiv_id": "2608.24115",
+  "version_read": "2608.24115v2",
+  "title": "PonderPounce: A Pretrained MLLM as an Episode Context Engine for Robot Control",
+  "posted": "2026-08-25",
+  "category": "policy trained to use context",
+  "weights_fixed": "yes",
+  "evaluated_on": "simulation and real robot",
+  "summary_line": "A pre-trained multimodal model reads the episode so far and any demonstrations, and passes what it infers to an action model.",
+  "compares_ways_of_choosing": false,
+  "negative_or_null_result": false,
+  "quotes_from_abstract": [
+   "with 60.98% mean success versus 40.67% for FrameSamp+Modul"
   ]
  },
  {
@@ -1199,6 +1505,19 @@
   ]
  },
  {
+  "arxiv_id": "2609.11875",
+  "version_read": "2609.11875v1",
+  "title": "UniMPA: A Unified Memory-Prediction-Action Model via Action-Grounded Transition Modeling",
+  "posted": "2026-09-10",
+  "category": "memory of the robot's own experience",
+  "weights_fixed": "unclear",
+  "evaluated_on": "simulation and real robot",
+  "summary_line": "Uses a predicted change in the scene to look up matching past visual and action experience.",
+  "compares_ways_of_choosing": false,
+  "negative_or_null_result": false,
+  "quotes_from_abstract": []
+ },
+ {
   "arxiv_id": "2609.13851",
   "version_read": "2609.13851v1",
   "title": "ReWeight: Leveraging Human Data for VLA Post-Training via Demonstration Retrieval and Sample Weighting",
@@ -1227,6 +1546,21 @@
   "negative_or_null_result": false,
   "quotes_from_abstract": [
    "In real-robot trials, human video demonstrations improve task completion even without robot action labels, while aligned action references yield further gains on contact-sensitive tasks."
+  ]
+ },
+ {
+  "arxiv_id": "2609.20646",
+  "version_read": "2609.20646v2",
+  "title": "TraceFlow: Guiding Frozen Flow-Matching Robot Policies with Success and Failure Traces",
+  "posted": "2026-09-17",
+  "category": "retrieval into context at run time",
+  "weights_fixed": "yes",
+  "evaluated_on": "simulation and real robot",
+  "summary_line": "Steers a frozen policy towards retrieved successful rollouts and away from retrieved failed ones.",
+  "compares_ways_of_choosing": false,
+  "negative_or_null_result": true,
+  "quotes_from_abstract": [
+   "On an ordered real-robot packing task the base completes 21 of 50 trials in order, TraceFlow 39, and one stacking round without any weight update 47"
   ]
  },
  {
@@ -1378,7 +1712,7 @@
   "posted": "2026-10-04",
   "category": "retrieval into context at run time",
   "weights_fixed": "yes",
-  "evaluated_on": "not stated",
+  "evaluated_on": "simulation",
   "summary_line": "Compares image-based, state-augmented, backbone-feature and random retrieval of demonstrations for a retrieval-augmented vision-language-action model.",
   "compares_ways_of_choosing": true,
   "negative_or_null_result": true,
@@ -1749,6 +2083,19 @@
   ]
  },
  {
+  "arxiv_id": "2611.32256",
+  "version_read": "2611.32256v1",
+  "title": "RoboDemo: Reconciling Demonstration Intent and Execution Progress for Long-Horizon Manipulation",
+  "posted": "2026-11-24",
+  "category": "policy trained to use context",
+  "weights_fixed": "yes",
+  "evaluated_on": "simulation and real robot",
+  "summary_line": "Takes a human video, or a compatible robot video retrieved from a simulation collection, and keeps its intent apart from progress so far.",
+  "compares_ways_of_choosing": false,
+  "negative_or_null_result": false,
+  "quotes_from_abstract": []
+ },
+ {
   "arxiv_id": "2611.41672",
   "version_read": "2611.41672v1",
   "title": "RAAG: Training-Free Retrieval-Augmented Action Generation Guided by Gripper--Object Geometry from Successful Experience",
@@ -1908,5 +2255,91 @@
    "On the 34 tasks that have expert demonstrations, it reaches 51.0 without expert data, between zero-shot RoboICL (36.0) and one-shot RoboICL (56.4).",
    "With GPT-6 Astra (xhigh), it raises zero-shot RoboICL from 73.0 to 85.4 on six tasks without expert demonstrations and approaches one-shot RoboICL on 17 tasks with demonstrations (62.8 versus 63.6)."
   ]
+ },
+ {
+  "arxiv_id": "2612.21000",
+  "version_read": "2612.21000v1",
+  "title": "I-WAM: Data-Efficient In-Context Learning from Human Videos with Supervised Interaction Tokens",
+  "posted": "2026-12-13",
+  "category": "human video as the demonstration",
+  "weights_fixed": "yes",
+  "evaluated_on": "simulation and real robot",
+  "summary_line": "A world-action model given one human video, trained with explicit labels for hands, objects and their relations.",
+  "compares_ways_of_choosing": false,
+  "negative_or_null_result": false,
+  "quotes_from_abstract": [
+   "I-WAM achieves 51.7% success on unseen RoboTwin 2.0 tasks prompted by recorded human videos",
+   "On a physical robot, I-WAM reaches 57.4% average success across 10 unseen manipulation tasks."
+  ]
+ },
+ {
+  "arxiv_id": "2612.24804",
+  "version_read": "2612.24804v1",
+  "title": "Identifying Embodiment Gaps as Context for Cross-Embodiment Robotic Policy Learning",
+  "posted": "2026-12-15",
+  "category": "policy trained to use context",
+  "weights_fixed": "yes",
+  "evaluated_on": "simulation and real robot",
+  "summary_line": "Infers from the robot's own movements how its body and cameras behave, and gives that to a shared policy as context.",
+  "compares_ways_of_choosing": false,
+  "negative_or_null_result": false,
+  "quotes_from_abstract": []
+ },
+ {
+  "arxiv_id": "2612.28200",
+  "version_read": "2612.28200v1",
+  "title": "ST-ICL: Spatiotemporal In-Context Learning from Demonstrations for Robotic Manipulation",
+  "posted": "2026-12-17",
+  "category": "policy trained to use context",
+  "weights_fixed": "yes",
+  "evaluated_on": "simulation and real robot",
+  "summary_line": "Lines up the current moment with the matching part of one demonstration and highlights the regions that move.",
+  "compares_ways_of_choosing": false,
+  "negative_or_null_result": false,
+  "quotes_from_abstract": [
+   "reaching 28.9% average success on unseen tasks, 7.3 percentage points above the strongest baseline",
+   "In real-world Franka Research 3 experiments, it achieves 65.0% success on unseen tasks, outperforming $π_{0.5}$ (42.5%)."
+  ]
+ },
+ {
+  "arxiv_id": "2612.27860",
+  "version_read": "2612.27860v1",
+  "title": "Lessons, Not Gradients: Experience-Driven Learning for Robotic Agents",
+  "posted": "2026-12-17",
+  "category": "memory of the robot's own experience",
+  "weights_fixed": "yes",
+  "evaluated_on": "simulation",
+  "summary_line": "A frozen vision-language model reflects on its own attempts, keeps the lessons, and can also learn from video demonstrations in context.",
+  "compares_ways_of_choosing": false,
+  "negative_or_null_result": false,
+  "quotes_from_abstract": [
+   "with video demonstrations providing an addi tional gain of 10.15 points after five in-context learning iter ations compared with learning from interaction alone"
+  ]
+ },
+ {
+  "arxiv_id": "2612.31854",
+  "version_read": "2612.31854v1",
+  "title": "MXI-RoboICL: Geometry-Aware Embodied In-Context Learning",
+  "posted": "2026-12-19",
+  "category": "general model prompted with demonstrations",
+  "weights_fixed": "yes",
+  "evaluated_on": "simulation",
+  "summary_line": "Gives a frozen general model one demonstration as sampled steps with camera pose, robot state and marked grasp points.",
+  "compares_ways_of_choosing": false,
+  "negative_or_null_result": false,
+  "quotes_from_abstract": []
+ },
+ {
+  "arxiv_id": "2612.33305",
+  "version_read": "2612.33305v1",
+  "title": "An Empirical Study of Nonparametric Replay for Few-Shot Robot Manipulation",
+  "posted": "2026-12-20",
+  "category": "retrieval into context at run time",
+  "weights_fixed": "yes",
+  "evaluated_on": "simulation",
+  "summary_line": "Retrieves and replays action chunks by comparing small images pixel by pixel, with no learned parts.",
+  "compares_ways_of_choosing": true,
+  "negative_or_null_result": false,
+  "quotes_from_abstract": []
  }
 ]
